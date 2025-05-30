@@ -49,5 +49,3 @@ R: Certo! Segui le linee guida nella sezione Sviluppo.
 Per domande o suggerimenti, apri una issue su GitHub oppure contatta Adam M.
 
 ---
-
-Se vuoi personalizzare meglio la Wiki, fammi sapere quali sezioni vuoi approfondire!
