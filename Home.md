@@ -1,4 +1,3 @@
-# Home
 
 Benvenuto nella Wiki di Snake!
 
