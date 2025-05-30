@@ -1,3 +1,0 @@
-- Usa le frecce direzionali per controllare il serpente.
-- Mangia il cibo per aumentare il punteggio.
-- Evita di andare contro i bordi o contro te stesso.
