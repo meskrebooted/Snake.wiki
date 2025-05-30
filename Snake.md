@@ -14,8 +14,7 @@ Qui troverai tutte le informazioni utili sul progetto: panoramica, istruzioni d�
 ---
 
 ## Introduzione
-
-Snake è un semplice clone del classico gioco Snake, sviluppato in C#.
+- Snake è un semplice clone del classico gioco Snake, sviluppato in C#.
 ---
 
 ## Guida all’uso
